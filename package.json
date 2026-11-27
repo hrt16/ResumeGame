@@ -1,0 +1,16 @@
+{
+  "name": "resume-game",
+  "version": "1.0.0",
+  "description": "Interactive game-based portfolio and resume for Hritaranjan De",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve -l 3000 .",
+    "start": "npx --yes serve -l 3000 ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hrt16/ResumeGame.git"
+  },
+  "author": "Hritaranjan De",
+  "license": "MIT"
+}
